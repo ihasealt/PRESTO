@@ -89,5 +89,3 @@ class AuthController extends Controller
         return redirect()->route('login');
     }
 }
-
-// Fixed 2 Des 2026

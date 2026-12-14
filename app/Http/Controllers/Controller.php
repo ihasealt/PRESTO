@@ -10,5 +10,3 @@ class Controller extends BaseController
 {
     use AuthorizesRequests, ValidatesRequests;
 }
-
-// Detailed 23 Nov 2026
