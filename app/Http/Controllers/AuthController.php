@@ -80,7 +80,6 @@ class AuthController extends Controller
 
         return redirect()->route('laporan')->with('success', 'Akun berhasil dibuat. Selamat datang di PRESTO!');
     }
-
     public function logout(Request $request): RedirectResponse
     {
         $request->session()->flush();
