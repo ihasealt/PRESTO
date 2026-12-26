@@ -7,3 +7,4 @@
         <p>{{ $copy }}</p>
     </section>
 @endsection
+
